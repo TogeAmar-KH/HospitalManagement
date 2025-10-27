@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In -Doctor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Health Clinic</a>
+        <div class="nav-links">
+            <!--Doctor sign up will be done by admin and admin account will be created in backend-->
+            <a href="signin.html">Patient Login</a>
+        </div>
+    </nav>
+    <div class="card">
+        <h1>Welcome Back! Doctor</h1>
+        <form action="doctor-appointments.html">
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Doctor Key</label>
+                <input type="password" id="password" name="Doctor Key" required>
+            </div>
+            <button type="submit" class="btn">Sign In</button>
+        </form>
+    </div>
+</body>
+</html>

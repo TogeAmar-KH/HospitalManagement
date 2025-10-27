@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Health Clinic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Health Clinic</a>
+        <div class="nav-links">
+            <a href="my-appointments.html">My Appointments</a>
+            <a href="signin.html" id="Logout">Logout</a>
+        </div>
+    </nav>
+    <div class="container">
+       <div class="card">
+            <h2>Book a New Appointment</h2>
+            <form action="my-appointments.html">
+                <div class="form-group">
+                    <label for="doctor">Select Doctor</label>
+                    <select id="doctor" name="doctor" required>
+                        <option value="">--Please choose a doctor--</option>
+                        <option value="1">Dr. Amit Kumar (General Physician)</option>
+                        <option value="3">Dr. Rohit Verma (Cardiologist)</option>
+                        <option value="4">Dr. Neha Singh (Pediatrician)</option>
+                    </select>
+                </div>
+               <!-- <div class="form-group">
+                    <label for="clinic">Select Clinic</label>
+                    <select id="clinic" name="clinic" required>
+                        <option value="">--Please choose a clinic--</option>
+                        <option value="1">City Health Clinic</option>
+                        <option value="2">GreenCare Hospital</option>
+                        <option value="3">Wellness Center</option>
+                    </select>
+                </div>-->
+                <div class="form-group">
+                    <label for="appointment_date">Appointment Date</label>
+                    <input type="date" id="appointment_date" name="appointment_date" required>
+                </div>
+                 <div class="form-group">
+                    <label for="slot">Available Time Slot</label>
+                    <select id="slot" name="slot" required>
+                        <option value="">--Please choose a time--</option>
+                        <option value="1">09:00 AM - 09:30 AM</option>
+                        <option value="2">09:30 AM - 10:00 AM</option>
+                        <option value="5">04:00 PM - 04:30 PM</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="reason">Reason for Visit</label>
+                    <input type="text" id="reason" name="reason" placeholder="e.g., Fever, Routine Checkup">
+                </div>
+                <button type="submit" class="btn">Confirm Appointment</button>
+            </form>
+       </div>
+    </div>
+</body>
+</html>
